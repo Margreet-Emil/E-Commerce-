@@ -1,0 +1,25 @@
+<h2 *ngIf="items.length === 0">Empty cart</h2>
+
+<div *ngIf="items.length > 0">
+    <div *ngFor="let item of items" class="card p-3 mb-2">
+        <div class="row align-items-center">
+            <div class="col-md-2">
+                <img [src]="item.thumbnail || item.images[0]" class="img-fluid rounded" />
+            </div>
+            <div class="col-md-6">
+                <h5>{{ item.title }}</h5>
+                <p>{{ item.description }}</p>
+            </div>
+            <div class="col-md-4 text-end">
+                <p>Price: {{ item.price }} $</p>
+                <div class="btn-group">
+                    <button (click)="changeQuantity(item.id, -1)" class="btn btn-outline-secondary">-</button>
+                    <button class="btn btn-light">{{ item.quantity }}</button>
+                    <button (click)="changeQuantity(item.id, 1)" class="btn btn-outline-secondary">+</button>
+                </div>
+                <br />
+                <button class="btn btn-danger mt-2" (click)="removeItem(item.id)">Remove</button>
+            </div>
+        </div>
+    </div>
+</div>

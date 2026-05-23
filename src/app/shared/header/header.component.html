@@ -1,0 +1,29 @@
+<nav>
+    <div class="contanier">
+        <div class="content">
+            <h2 class="logo">Market</h2>
+            <ul>
+                <li>
+                    <a routerLink="/home" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">Home</a>
+                </li>
+                <li> <a routerLink="/login" routerLinkActive="active" [routerLinkActiveOptions]="{exact:true}">Login</a>
+                </li>
+
+                <li>
+                    <a routerLink="/register" routerLinkActive="active"
+                        [routerLinkActiveOptions]="{exact:true}">Register</a>
+                </li>
+                <li>
+                    <a routerLink="/cart" routerLinkActive="active" [routerLinkActiveOptions]="{exact:true}"> cart</a>
+                    <a routerLink="/cart" class="btn position-relative">🛒
+                        <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">
+                            {{ cartCount }}</span></a>
+
+                </li>
+            </ul>
+
+
+
+        </div>
+    </div>
+</nav>

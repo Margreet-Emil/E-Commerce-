@@ -1,0 +1,50 @@
+nav {
+    background: linear-gradient(to right, rgb(103, 4, 47), rgb(177, 16, 112));
+    color: whitesmoke;
+    padding: 10px 0;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #fbf6f6;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+ul {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    margin: 0;
+    padding: 25px 100px;
+}
+
+li a {
+    color: #fbf6f6;
+    font-size: 20px;
+    text-decoration: none;
+}
+
+li a.active {
+    text-decoration: none;
+    font-weight: bold;
+    color: rgb(248, 195, 222);
+
+}
+
+.cart-link a {
+    color: #fff;
+    font-size: 20px;
+    text-decoration: none;
+}

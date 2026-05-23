@@ -1,0 +1,25 @@
+<div *ngIf="product; else loading" class="container mt-4">
+    <div class="row">
+        <div class="col-md-5">
+            <img [src]="product.thumbnail" class="img-fluid rounded" alt="Product Image" />
+        </div>
+        <div class="col-md-7">
+            <h2>{{ product.title }}</h2>
+            <p>{{ product.description }}</p>
+            <p><strong>Rating:</strong> {{ product.rating }} ⭐</p>
+
+            <h5 class="mt-4">Customer Reviews:</h5>
+            <ul class="list-group">
+                <li *ngFor="let review of product.reviews" class="list-group-item">
+                    <strong>{{ review.reviewerName }}:</strong> {{ review.comment }}
+                    <br />
+                    <small>Rating: {{ review.rating }} ⭐</small>
+                </li>
+            </ul>
+        </div>
+    </div>
+</div>
+
+<ng-template #loading>
+    <p>Loading product details...</p>
+</ng-template>

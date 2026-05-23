@@ -1,0 +1,32 @@
+form {
+
+    font-size: 19px;
+    padding: 7px;
+    margin: 25px;
+
+}
+
+.container {
+    margin-top: 60px;
+    border: 1px solid rgb(244, 163, 208);
+    width: 60%;
+}
+
+.btn {
+    background-color: rgb(167, 30, 75);
+    color: rgb(244, 238, 243);
+    font-size: 19px;
+    font-weight: 400;
+    transition: ease-out 0.3s;
+}
+
+.btn:hover {
+    transform: scale(1.1);
+}
+
+p {
+    font-weight: 500;
+    font-size: 19px;
+    display: flex;
+    padding-left: 30px;
+}
