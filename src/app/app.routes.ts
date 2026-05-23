@@ -6,10 +6,7 @@ import { CartComponent } from './cart/cart.component';
 import { NotFoundComponent } from './not-found/not-found.component';
 import { ProductDetailsComponent } from './products/products-details/products-details.component';
 
-
-
 export const routes: Routes = [
-
     {
         path: '',
         component: HomeComponent
@@ -30,12 +27,13 @@ export const routes: Routes = [
         path: 'cart',
         component: CartComponent
     },
-    { path: 'details/:id', component: ProductDetailsComponent },
-
+    { 
+        path: 'details/:id', 
+        component: ProductDetailsComponent,
+        data: { prerender: false }
+    },
     {
         path: '**',
         component: NotFoundComponent
     }
-
 ];
-
